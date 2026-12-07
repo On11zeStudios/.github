@@ -1,6 +1,12 @@
-# 🎮 On11ze Studios
+<p align="center">
+  <img src="./assets/on11ze-studios-banner.png" alt="On11ze Studios" width="100%">
+</p>
 
-**Transformando ideias em jogos e experiências interativas.**
+<p align="center">
+  <strong>Transformando ideias em jogos e experiências interativas.</strong>
+</p>
+
+---
 
 A **On11ze Studios** é um estúdio independente de desenvolvimento de jogos, dedicado à criação de projetos originais, experiências interativas e novas formas de entretenimento.
 
@@ -18,6 +24,7 @@ Nosso objetivo é transformar criatividade em experiências digitais, explorando
 Acreditamos que cada projeto é uma oportunidade de aprender, experimentar e evoluir.
 
 Valorizamos:
+
 - Criatividade e inovação.
 - Aprendizado contínuo.
 - Desenvolvimento e experimentação.
